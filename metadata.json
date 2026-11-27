@@ -1,0 +1,6 @@
+{
+  "name": "민트급식 위젯",
+  "description": "다음날 학교 급식 식단과 영양 정보를 깔끔한 민트색 카드 위젯으로 보여주는 한국 학교 급식 프로그램",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
